@@ -77,4 +77,4 @@ changes (imports, `Deno.*` APIs, removed Deno KV client, commands).
 
 ## Documentation
 
-- LLM sitemap: https://probitas-test.github.io/llms.txt
+- LLM sitemap: https://probitas.lambdalisue.com/llms.txt

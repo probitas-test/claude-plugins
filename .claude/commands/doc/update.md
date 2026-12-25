@@ -8,11 +8,11 @@ description: Sync plugin content with latest Probitas documentation
 
    Use WebFetch to get the latest docs:
 
-   - https://probitas-test.github.io/llms.txt
-   - https://probitas-test.github.io/docs/scenario/index.md
-   - https://probitas-test.github.io/docs/client/index.md
-   - https://probitas-test.github.io/docs/expect/index.md
-   - https://probitas-test.github.io/docs/configuration/index.md
+   - https://probitas.lambdalisue.com/llms.txt
+   - https://probitas.lambdalisue.com/docs/scenario/index.md
+   - https://probitas.lambdalisue.com/docs/client/index.md
+   - https://probitas.lambdalisue.com/docs/expect/index.md
+   - https://probitas.lambdalisue.com/docs/configuration/index.md
 
 2. **Review and update plugin files**
 

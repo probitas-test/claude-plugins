@@ -309,7 +309,7 @@ const data = res.json as T | null;
   `node_modules/@probitas-test/expect/dist/**/*.d.ts`
 - JSR API reference: https://jsr.io/@probitas/probitas/doc (e.g.
   `/doc/client/http`, `/doc/expect`)
-- LLM sitemap: https://probitas-test.github.io/llms.txt
+- LLM sitemap: https://probitas.lambdalisue.com/llms.txt
 
 ## Checklist
 
