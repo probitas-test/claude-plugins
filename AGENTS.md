@@ -1,7 +1,7 @@
 # probitas-test Claude Plugins
 
 Official Claude Code plugin marketplace for
-[Probitas](https://probitas-test.github.io/) ecosystem.
+[Probitas](https://probitas.lambdalisue.com/) ecosystem.
 
 There is no build step: the plugins are Markdown and JSON.
 
@@ -49,8 +49,8 @@ manifest parses; `just fmt` fixes the formatting.
 
 Plugin content is based on the Probitas documentation:
 
-- Site: https://probitas-test.github.io/
-- LLM sitemap: https://probitas-test.github.io/llms.txt
+- Site: https://probitas.lambdalisue.com/
+- LLM sitemap: https://probitas.lambdalisue.com/llms.txt
 
 Use `/doc:update` to sync the plugin content with the latest documentation.
 

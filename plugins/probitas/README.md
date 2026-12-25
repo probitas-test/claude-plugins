@@ -1,6 +1,6 @@
 # Probitas Plugin for Claude Code
 
-Integration plugin for [Probitas](https://probitas-test.github.io/)
+Integration plugin for [Probitas](https://probitas.lambdalisue.com/)
 scenario testing framework.
 
 ## Features

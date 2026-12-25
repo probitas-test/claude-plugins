@@ -29,6 +29,6 @@ npm install -D @types/node   # then set "types": ["node"] in tsconfig.json compi
 ```
 
 If `probitas` command not found, fetch installation instructions from:
-https://probitas-test.github.io/docs/installation/index.md
+https://probitas.lambdalisue.com/docs/installation/index.md
 
 Report created files to user.

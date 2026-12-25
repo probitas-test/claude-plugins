@@ -80,4 +80,4 @@ Use `--json` for machine-readable output.
 
 ## Documentation
 
-https://probitas-test.github.io/
+https://probitas.lambdalisue.com/
